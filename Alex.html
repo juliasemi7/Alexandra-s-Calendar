@@ -27,7 +27,7 @@
             --pkg-sep-bg: #fef3c7; --pkg-sep-text: #b45309;
             --pkg-oct-bg: #ffe4e6; --pkg-oct-text: #be123c;
             --pkg-nov-bg: #e2e8f0; --pkg-nov-text: #334155;
-            --pkg-dec-bg: #f3e8ff; --pkg-dec-text: #6b21a8;
+            --pkg-dec-bg: #dbeafe; --pkg-dec-text: #1e40af;
         }
         body {
             background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
@@ -43,8 +43,10 @@
         .pkg-october { background-color: var(--pkg-oct-bg); color: var(--pkg-oct-text); font-weight: 700; }
         .pkg-november { background-color: var(--pkg-nov-bg); color: var(--pkg-nov-text); font-weight: 700; }
         .pkg-december { background-color: var(--pkg-dec-bg); color: var(--pkg-dec-text); font-weight: 700; }
+        
         .weekend { background-color: #fef2f2; color: #ef4444; }
         .other-month { color: #cbd5e1; font-weight: 400; }
+        
         .alex-lesson {
             box-shadow: inset 0 0 0 2px #2563eb;
             font-weight: 800 !important;
@@ -129,7 +131,7 @@
         const octoberPackage = generateWorkingDays("2026-10-01", 20);
         const novemberPackage = generateWorkingDays("2026-11-06", 20);
         
-        // Новый декабрьский пакет
+        // Декабрьский пакет: с 4 декабря
         const decemberPackage = generateWorkingDays("2026-12-04", 20);
 
         function getDaysInMonth(y, m) { return new Date(y, m + 1, 0).getDate(); }
